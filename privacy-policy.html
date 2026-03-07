@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Formation</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --green: #2E7D32;
+      --green-light: #f0f7f0;
+      --ink: #1a1a1a;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      color: var(--ink);
+      background: #fafaf9;
+      line-height: 1.75;
+    }
+
+    header {
+      background: var(--green);
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 999px;
+      padding: 6px 16px;
+      font-size: 12px;
+      font-weight: 500;
+      color: rgba(255,255,255,0.9);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .field-icon {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #fff;
+    }
+
+    header h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      color: #fff;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      color: rgba(255,255,255,0.75);
+      font-size: 15px;
+    }
+
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+
+    .summary-card {
+      background: var(--green-light);
+      border-left: 3px solid var(--green);
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin-bottom: 48px;
+    }
+
+    .summary-card p {
+      font-size: 15px;
+      color: #374151;
+    }
+
+    .summary-card strong {
+      color: var(--green);
+      font-weight: 500;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.35rem;
+      font-weight: 400;
+      color: var(--ink);
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p {
+      font-size: 15px;
+      color: #374151;
+      margin-bottom: 12px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 12px 0;
+    }
+
+    ul li {
+      font-size: 15px;
+      color: #374151;
+      padding: 6px 0 6px 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '⚽';
+      font-size: 11px;
+      position: absolute;
+      left: 0;
+      top: 9px;
+    }
+
+    a {
+      color: var(--green);
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s;
+    }
+
+    a:hover { border-color: var(--green); }
+
+    .effective-date {
+      display: inline-block;
+      background: var(--border);
+      border-radius: 4px;
+      padding: 2px 10px;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 32px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="badge"><span class="field-icon"></span> Formation App</div>
+  <h1>Privacy Policy</h1>
+  <p>Simple app. Simple policy.</p>
+</header>
+
+<main>
+  <span class="effective-date">Effective date: January 2026</span>
+
+  <div class="summary-card">
+    <p><strong>The short version:</strong> Formation stores all your data locally on your device. We don't collect it, transmit it, or share it. There are no accounts, no servers, and no tracking.</p>
+  </div>
+
+  <section>
+    <h2>Overview</h2>
+    <p>Formation ("the app") is a native iOS soccer tactical board app for coaches. This privacy policy explains how the app handles your information.</p>
+    <p>Formation is developed by an individual developer and is not affiliated with any organization that collects or processes personal data on your behalf.</p>
+  </section>
+
+  <section>
+    <h2>Data We Collect</h2>
+    <p>Formation does not collect any personal data. Specifically:</p>
+    <ul>
+      <li>No account registration or login is required</li>
+      <li>No names, email addresses, or contact information are collected</li>
+      <li>No usage analytics or behavioral tracking</li>
+      <li>No crash reporting that transmits data externally</li>
+      <li>No advertising identifiers</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>How Your Data Is Stored</h2>
+    <p>All data you create in Formation — including team rosters, player names, jersey numbers, saved boards, and tactical drawings — is stored exclusively on your device using Apple's SwiftData framework.</p>
+    <p>This data never leaves your device. It is not backed up to any external server operated by Formation's developer. Standard iOS device backups (iCloud or iTunes) may include this data subject to your own device backup settings, which are entirely under your control.</p>
+  </section>
+
+  <section>
+    <h2>Third-Party Services</h2>
+    <p>Formation does not integrate any third-party analytics, advertising, or data collection SDKs. The app makes no network requests to external services.</p>
+  </section>
+
+  <section>
+    <h2>Children's Privacy</h2>
+    <p>Formation does not knowingly collect any information from children or anyone else. The app contains no data collection mechanisms regardless of the user's age.</p>
+  </section>
+
+  <section>
+    <h2>Data Deletion</h2>
+    <p>All data stored by Formation can be deleted at any time by:</p>
+    <ul>
+      <li>Deleting individual boards or teams within the app</li>
+      <li>Uninstalling the app from your device, which removes all locally stored data</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Changes to This Policy</h2>
+    <p>If the app is updated in a way that changes how data is handled, this policy will be updated and a new effective date will be noted. Continued use of the app after such changes constitutes acceptance of the updated policy.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>If you have any questions about this privacy policy, you can reach the developer at: <a href="mailto:gjose3638@gmail.com">gjose3638@gmail.com</a></p>
+
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 Formation. All rights reserved.
+</footer>
+
+</body>
+</html>
