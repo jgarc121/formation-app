@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Support for Formation: Soccer Tactics, the tactics board for soccer coaches." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formation Support — Soccer Tactics Board</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --green: #2E7D32;
+      --green-light: #f0f7f0;
+      --ink: #1a1a1a;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      color: var(--ink);
+      background: #fafaf9;
+      line-height: 1.75;
+    }
+
+    header {
+      background: var(--green);
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 999px;
+      padding: 6px 16px;
+      font-size: 12px;
+      font-weight: 500;
+      color: rgba(255,255,255,0.9);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .field-icon {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #fff;
+    }
+
+    header h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      color: #fff;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      color: rgba(255,255,255,0.75);
+      font-size: 15px;
+    }
+
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+
+    .summary-card {
+      background: var(--green-light);
+      border-left: 3px solid var(--green);
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin-bottom: 48px;
+    }
+
+    .summary-card p {
+      font-size: 15px;
+      color: #374151;
+    }
+
+    .summary-card strong {
+      color: var(--green);
+      font-weight: 500;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.35rem;
+      font-weight: 400;
+      color: var(--ink);
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p {
+      font-size: 15px;
+      color: #374151;
+      margin-bottom: 12px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 12px 0;
+    }
+
+    ul li {
+      font-size: 15px;
+      color: #374151;
+      padding: 6px 0 6px 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '⚽';
+      font-size: 11px;
+      position: absolute;
+      left: 0;
+      top: 9px;
+    }
+
+    a {
+      color: var(--green);
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s;
+    }
+
+    a:hover { border-color: var(--green); }
+
+    .effective-date {
+      display: inline-block;
+      background: var(--border);
+      border-radius: 4px;
+      padding: 2px 10px;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 32px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .contact-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 48px;
+      text-align: center;
+    }
+    .contact-card p { margin-bottom: 6px; }
+    .contact-card .email { font-size: 18px; }
+    h3 {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--ink);
+      margin: 20px 0 4px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="badge"><span class="field-icon"></span> Formation App</div>
+  <h1>Formation Support</h1>
+  <p>Set the lineup. Draw the play. Share it with your team.</p>
+</header>
+
+<main>
+  <div class="contact-card">
+    <p>Questions, bugs or ideas? Email the developer.</p>
+    <p class="email"><a href="mailto:gjose3638@gmail.com?subject=Formation%20Support">gjose3638@gmail.com</a></p>
+  </div>
+
+  <section>
+    <h2>About Formation</h2>
+    <p>Formation: Soccer Tactics is a tactics board for iPhone and iPad, built for coaches on the sideline. Set your lineup for 5v5, 7v7, 9v9 or 11v11, manage your roster, handle substitutions, draw plays and share the board with your team.</p>
+  </section>
+
+  <section>
+    <h2>Common Questions</h2>
+
+    <h3>Do I need an internet connection?</h3>
+    <p>No. Formation works fully offline, so it works at any field.</p>
+
+    <h3>Do I need an account?</h3>
+    <p>No. There is no sign-up and no login. Open the app and start coaching.</p>
+
+    <h3>Where is my data stored?</h3>
+    <p>Everything you create, including teams, players and boards, stays on your device. Nothing is sent to a server. See the <a href="privacy-policy.html">Privacy Policy</a> for details.</p>
+
+    <h3>How do I share a board with my team?</h3>
+    <p>Use the share button on the board to export it as an image, then send it through Messages, email or any app on your device.</p>
+
+    <h3>How do I delete my data?</h3>
+    <p>Delete individual boards or teams inside the app, or uninstall Formation to remove all of its data from your device.</p>
+
+    <h3>Found a bug?</h3>
+    <p>Email <a href="mailto:gjose3638@gmail.com?subject=Formation%20Bug">gjose3638@gmail.com</a> with your device model, iOS version and what happened. A screenshot helps.</p>
+  </section>
+
+  <section>
+    <h2>Legal</h2>
+    <ul>
+      <li><a href="privacy-policy.html">Privacy Policy</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  &copy; 2026 Formation. All rights reserved.
+</footer>
+
+</body>
+</html>
